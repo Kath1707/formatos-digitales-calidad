@@ -195,9 +195,17 @@ def _listar_hijos(*partes: str) -> list[dict]:
     items: list[dict] = []
     while url:
         resp = _http("GET", url)
-        if resp.status_code == 404:
+         if resp.status_code == 404:
+            # --- DIAGNÓSTICO TEMPORAL ---
+            base = f"{GRAPH}/users/{quote(_usuario())}/drive"
+            d = _http("GET", base)
+            r = _http("GET", base + "/root/children?$select=name&$top=200")
             raise ArchivoNoEncontrado(
-                f"No encontré la carpeta '{'/'.join([_raiz(), *partes])}' en OneDrive."
+                f"DIAGNÓSTICO | usuario: {_usuario()} "
+                f"| buscando: {'/'.join([_raiz(), *partes])} "
+                f"| respuesta: {resp.json().get('error', {}).get('message')} "
+                f"| drive {d.status_code}: {d.json().get('webUrl') or d.json().get('error')} "
+                f"| raíz {r.status_code}: {[i['name'] for i in r.json().get('value', [])]}"
             )
         if resp.status_code != 200:
             raise _error_graph(resp, "No se pudo listar la carpeta de OneDrive")
