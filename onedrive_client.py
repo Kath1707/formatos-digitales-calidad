@@ -195,7 +195,7 @@ def _listar_hijos(*partes: str) -> list[dict]:
     items: list[dict] = []
     while url:
         resp = _http("GET", url)
-         if resp.status_code == 404:
+        if resp.status_code == 404:
             # --- DIAGNÓSTICO TEMPORAL ---
             base = f"{GRAPH}/users/{quote(_usuario())}/drive"
             d = _http("GET", base)
