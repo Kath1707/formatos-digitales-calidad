@@ -43,7 +43,7 @@ import utils_riesgo as ur
 # CONFIGURACIÓN GENERAL
 # ----------------------------------------------------------------------------
 
-EXCEL_PATH = "MA-PL-019_PLAN_CALIDAD_DE_PRODUCTOS.xlsx"  # mismo nivel que este .py
+EXCEL_PATH = "MA-PL-019_PLAN_CALIDAD_DE_PRODUCTOS_2026.xlsx"  # mismo nivel que este .py
 SHEET_NAME = "PROCESO-B2B-STB"
 CLIENTE_FIJO = "STARBUCKS"
 AREA_FIJA = "EMPAQUE"
