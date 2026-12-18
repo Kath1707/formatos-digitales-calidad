@@ -57,9 +57,8 @@ EQUIPO_CALIDAD = [
     "Verónica Iriarte",
     "Cristina Merino",
     "Lisseth Aspíllaga",
-    "Sandra Chavez",
-    "Alejandro Herrera",
-    "Katherin Hidalgo",
+    "Richard Melgarejo",
+    "Alejandro Herrera",   
 ]
 
 SUBCARPETA_DRIVE = "Productos Terminados"
