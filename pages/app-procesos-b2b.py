@@ -64,9 +64,8 @@ EQUIPO_CALIDAD = [
     "Verónica Iriarte",
     "Cristina Merino",
     "Lisseth Aspíllaga",
-    "Sandra Chavez",
+    "Richard Melgarejo",
     "Alejandro Herrera",
-    "Katherin Hidalgo",
 ]
 
 TURNOS = ["Día", "Tarde", "Madrugada"]
